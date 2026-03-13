@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IBE | Integrated Business & Engineering</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;700;900&family=Outfit:wght@300;600;800&family=Roboto+Mono:wght@400;700&display=swap" rel="stylesheet">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/MotionPathPlugin.min.js"></script>
+</head>
+<body>
+    <div class="cursor"></div>
+    <div class="cursor-follower"></div>
+
+    <nav>
+        <div class="logo">IBE<span>.</span></div>
+        <ul class="nav-links">
+            <li><a href="#hero">Genesis</a></li>
+            <li><a href="#integration">Integration</a></li>
+            <li><a href="#rube">Process</a></li>
+            <li><a href="#contact">Apply</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <!-- Hero Section: The Split -->
+        <section id="hero" class="split-pane">
+            <div class="pane pane-left">
+                <div class="pane-content">
+                    <h2 class="category">THE STRATEGIST</h2>
+                    <h1 class="title">BUSINESS</h1>
+                    <p class="description">Mastering market dynamics, financial systems, and global leadership through data-driven insight.</p>
+                </div>
+                <div class="bg-pattern business-pattern"></div>
+            </div>
+            <div class="pane pane-right">
+                <div class="pane-content">
+                    <h2 class="category">THE ARCHITECT</h2>
+                    <h1 class="title">ENGINEERING</h1>
+                    <p class="description">Designing complex systems, optimizing performance, and building the future with technical precision.</p>
+                </div>
+                <div class="bg-pattern engineering-pattern"></div>
+            </div>
+            <div class="split-center">
+                <div class="center-line"></div>
+                <div class="center-core">
+                    <div class="core-box">IBE</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Integration Section: The Merge -->
+        <section id="integration" class="dark-section">
+            <div class="container">
+                <div class="section-header">
+                    <span class="eyebrow">Synergy in Motion</span>
+                    <h2>Where Concepts <span class="gradient-text text-ibe">Collide</span></h2>
+                </div>
+                <div class="integration-grid">
+                    <div class="integration-card card-business" id="card-b1">
+                        <h3>Market Analysis</h3>
+                    </div>
+                    <div class="integration-card card-engineering" id="card-e1">
+                        <h3>System Architecture</h3>
+                    </div>
+                    <div class="integration-bridge">
+                        <div class="bridge-line"></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Rube Goldberg Section: The Process -->
+        <section id="rube" class="rube-section">
+            <div class="rube-container">
+                <div class="machine-path" id="machinePath">
+                    <!-- SVG Path for the machine ball -->
+                    <svg width="100%" height="100%" viewBox="0 0 1000 1000" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path id="ballPath" d="M100,100 C200,100 300,300 100,500 S500,900 900,500 S700,100 900,100" stroke="rgba(255,255,255,0.1)" stroke-width="2" />
+                    </svg>
+                    <div class="ball" id="machineBall"></div>
+
+                    <!-- Interactive Trigger Points -->
+                    <div class="trigger trigger-1" style="top: 10%; left: 10%;">
+                        <div class="trigger-box">
+                            <span class="trigger-label">OPPORTUNITY</span>
+                            <div class="trigger-icon icon-biz"></div>
+                        </div>
+                    </div>
+                    <div class="trigger trigger-2" style="top: 50%; left: 10%;">
+                        <div class="trigger-box">
+                            <span class="trigger-label">PROTOTYPE</span>
+                            <div class="trigger-icon icon-eng"></div>
+                        </div>
+                    </div>
+                    <div class="trigger trigger-3" style="top: 50%; left: 90%;">
+                        <div class="trigger-box">
+                            <span class="trigger-label">SCALE</span>
+                            <div class="trigger-icon icon-biz"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Final Call to Action -->
+        <section id="contact" class="cta-section">
+            <div class="cta-card">
+                <h2>Join the 1%.</h2>
+                <p>IBE is not just a degree. It's an operating system for the modern world.</p>
+                <button class="btn-glow">Explore the Program</button>
+            </div>
+        </section>
+    </main>
+
+    <script src="main.js"></script>
+</body>
+</html>
